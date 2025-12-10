@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1000</width>
+    <height>700</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>EcoGarden Manager</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QLabel" name="lblTitulo">
+      <property name="font">
+       <font>
+        <pointsize>16</pointsize>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="text">
+       <string>🌿 Gerenciamento de Plantas e Automação</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+
+    <item>
+     <widget class="QTableWidget" name="tableWidget">
+      <property name="selectionBehavior">
+       <enum>QAbstractItemView::SelectRows</enum>
+      </property>
+      <column>
+       <property name="text">
+        <string>ID</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Nome Comum</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Local</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Saúde</string>
+       </property>
+      </column>
+     </widget>
+    </item>
+
+    <item>
+     <widget class="QGroupBox" name="groupBoxDetalhes">
+      <property name="title">
+       <string>Detalhes e Manejo</string>
+      </property>
+      <layout class="QGridLayout" name="gridLayout">
+
+       <item row="0" column="0"><widget class="QLabel" name="l1"><property name="text"><string>ID:</string></property></widget></item>
+       <item row="0" column="1"><widget class="QLineEdit" name="idLineEdit"><property name="readOnly"><bool>true</bool></property><property name="placeholderText"><string>Gerado Automaticamente</string></property></widget></item>
+
+       <item row="0" column="2"><widget class="QLabel" name="l2"><property name="text"><string>Nome Comum:</string></property></widget></item>
+       <item row="0" column="3"><widget class="QLineEdit" name="nomeComumLineEdit"/></item>
+
+       <item row="1" column="0"><widget class="QLabel" name="l3"><property name="text"><string>Espécie Científica:</string></property></widget></item>
+       <item row="1" column="1"><widget class="QLineEdit" name="especieCientificaLineEdit"/></item>
+
+       <item row="1" column="2"><widget class="QLabel" name="l4"><property name="text"><string>Localização:</string></property></widget></item>
+       <item row="1" column="3"><widget class="QLineEdit" name="localizacaoLineEdit"/></item>
+
+       <item row="2" column="0"><widget class="QLabel" name="l5"><property name="text"><string>Status Saúde:</string></property></widget></item>
+       <item row="2" column="1"><widget class="QLineEdit" name="statusSaudeLineEdit"/></item>
+
+       <item row="2" column="2"><widget class="QLabel" name="l6"><property name="text"><string>Data Plantio:</string></property></widget></item>
+       <item row="2" column="3"><widget class="QDateEdit" name="dataPlantioDateEdit"><property name="calendarPopup"><bool>true</bool></property></widget></item>
+
+       <item row="3" column="0"><widget class="QLabel" name="l7"><property name="text"><string>Última Rega:</string></property></widget></item>
+       <item row="3" column="1"><widget class="QDateEdit" name="ultimaRegaDateEdit"><property name="calendarPopup"><bool>true</bool></property></widget></item>
+
+       <item row="3" column="2"><widget class="QLabel" name="l8"><property name="text"><string>Última Adubação:</string></property></widget></item>
+       <item row="3" column="3"><widget class="QDateEdit" name="ultimaAdubacaoDateEdit"><property name="calendarPopup"><bool>true</bool></property></widget></item>
+
+       <item row="3" column="4"><widget class="QLabel" name="l9"><property name="text"><string>Última Poda:</string></property></widget></item>
+       <item row="3" column="5"><widget class="QDateEdit" name="ultimaPodaDateEdit"><property name="calendarPopup"><bool>true</bool></property></widget></item>
+
+      </layout>
+     </widget>
+    </item>
+
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayoutButtons">
+      <item>
+       <widget class="QPushButton" name="btnNovo">
+        <property name="text">
+         <string>✨ Nova Planta</string>
+        </property>
+        <property name="toolTip">
+         <string>Limpar campos para cadastrar nova</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnSalvar">
+        <property name="text">
+         <string>💾 Salvar / Atualizar</string>
+        </property>
+        <property name="toolTip">
+         <string>Salvar as alterações no banco de dados</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnExcluir">
+        <property name="text">
+         <string>❌ Excluir Selecionada</string>
+        </property>
+        <property name="toolTip">
+         <string>Remover planta permanentemente</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
